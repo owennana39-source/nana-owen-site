@@ -1,17 +1,40 @@
 # NANA OWEN — Citations & Réflexions
 
-Site éditorial statique en français, conçu pour GitHub Pages.
+Site éditorial statique en français, publié avec GitHub Pages.
+
+## Site public
+
+https://owennana39-source.github.io/nana-owen-site/
 
 ## Pages
-Accueil, Citations, Réflexions, À propos, Contact, Confidentialité et page 404.
+
+- Accueil
+- À propos
+- Citations (en préparation)
+- Réflexions (en préparation)
+- Contact (informations à confirmer)
+- Confidentialité
+- Page 404
 
 ## Publication
-Dans GitHub : Settings → Pages → Build and deployment → Source → GitHub Actions. Le workflow `.github/workflows/pages.yml` publie à chaque mise à jour de `main`.
 
-URL prévue : https://owennana39-source.github.io/nana-owen-site/
+Le dépôt utilise le mécanisme de publication GitHub Pages intégré. Les modifications poussées sur la branche `main` déclenchent le processus de construction et de déploiement Pages.
+
+## Référencement
+
+- La page d’accueil contient la balise de validation Google Search Console.
+- Le fichier `robots.txt` autorise l’exploration des pages publiques.
+- Le sitemap est disponible à l’adresse :
+  https://owennana39-source.github.io/nana-owen-site/sitemap.xml
+- Les pages Citations, Réflexions et Contact restent temporairement exclues de l’index Google tant que leur contenu n’est pas complet.
+- Une demande d’indexation ne garantit pas l’inclusion dans les résultats de recherche.
 
 ## Contenus et confidentialité
-Les citations et réflexions restent vides jusqu’à réception de textes validés. Aucune biographie, adresse, coordonnée ou lien social n’est inventé. Le portrait fourni n’est pas encore inclus dans cette première publication technique ; le monogramme sert de visuel temporaire.
+
+Les citations, réflexions, informations biographiques et coordonnées ne sont pas inventées. Elles seront publiées après validation de leur contenu.
+
+Le portrait personnel n’est pas encore intégré dans cette version publique ; le monogramme sert de visuel temporaire.
 
 ## Administration
+
 L’espace d’administration et son backend Supabase ne sont pas activés dans cette version publique. Ne jamais publier de mot de passe, jeton ou clé privée dans ce dépôt.
