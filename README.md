@@ -12,7 +12,8 @@ https://owennana39-source.github.io/nana-owen-site/
 - À propos
 - Citations (en préparation)
 - Réflexions (en préparation)
-- Contact (informations à confirmer)
+- Contact (canal public dédié à confirmer)
+- Conditions d’utilisation
 - Confidentialité
 - Page 404
 
