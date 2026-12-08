@@ -1,0 +1,6 @@
+[
+  {
+    "_schema": "nana-owen-citations-v1",
+    "_instructions": "Ajoute chaque nouvelle citation comme un objet après celui-ci. Les champs quote, author, category et date sont recommandés. image est facultatif."
+  }
+]
