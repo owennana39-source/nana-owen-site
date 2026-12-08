@@ -38,3 +38,10 @@ Le portrait personnel n’est pas encore intégré dans cette version publique ;
 ## Administration
 
 L’espace d’administration et son backend Supabase ne sont pas activés dans cette version publique. Ne jamais publier de mot de passe, jeton ou clé privée dans ce dépôt.
+
+
+## Publication quotidienne des citations
+
+La collection utilise `data/citations.json` et son affichage est généré automatiquement par `assets/js/citations.js`. Les cartes partagent un même modèle responsive, avec recherche, filtres par catégorie, date, auteur, source, image facultative et copie du texte. Le guide complet et la commande quotidienne à donner à ChatGPT sont dans `GUIDE-PUBLICATION-CITATIONS.md`.
+
+Les citations peuvent être ajoutées ou modifiées dans le JSON via GitHub. Le site reste statique : aucun formulaire public ne publie directement dans le dépôt et aucune clé GitHub ne doit être exposée dans le navigateur.
