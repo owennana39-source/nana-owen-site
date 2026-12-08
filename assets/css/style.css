@@ -1,1 +1,61 @@
 :root{--ink:#171612;--paper:#f5f1e8;--gold:#c6a66b;--muted:#aaa397}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif}a{color:inherit;text-decoration:none}header,footer{display:flex;align-items:center;justify-content:space-between;padding:22px max(6vw,20px);background:var(--ink);color:var(--paper)}.brand{display:flex;gap:13px;align-items:center;font-size:15px;letter-spacing:.12em}.brand b{border:1px solid var(--gold);padding:12px;color:var(--gold);font-size:19px}.brand small{display:block;color:var(--muted);font:9px Arial;letter-spacing:.2em;margin-top:5px}nav{display:flex;gap:25px;font:12px Arial;letter-spacing:.06em}nav a:hover{color:var(--gold)}#menu{display:none}.hero{min-height:570px;padding:90px max(9vw,24px);display:grid;grid-template-columns:1.2fr .8fr;gap:7vw;align-items:center}.eyebrow{font:10px Arial;letter-spacing:.24em;color:#9b7b43}.hero h1{font-size:clamp(48px,7vw,88px);line-height:.98;font-weight:400;margin:24px 0}.hero h1 em,.page h1 em{color:#a78349}.lead,.page p{font:16px/1.8 Arial;color:#68645d;max-width:590px}.button{display:inline-block;background:var(--ink);color:var(--paper);padding:17px 23px;margin-top:22px;font:11px Arial;letter-spacing:.08em}.button:hover{background:#92723f}.portrait{min-height:350px;background:linear-gradient(145deg,#302b20,#171612);border:1px solid var(--gold);display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--gold)}.portrait span{font-size:100px;letter-spacing:.1em}.portrait small{font:9px Arial;letter-spacing:.25em}.band{background:#e9e2d4;padding:65px max(9vw,24px)}.band h2,.closing h2{font-size:clamp(26px,4vw,43px);font-weight:400;max-width:900px;line-height:1.25}.section{padding:80px max(9vw,24px)}.section h2{font-size:42px;font-weight:400}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:35px}.cards a{padding:30px;background:#e9e2d4;min-height:230px}.cards .dark{background:var(--ink);color:var(--paper)}.cards small{font:10px Arial;letter-spacing:.2em;color:#a78349}.cards h3{font-size:28px;font-weight:400}.cards p{font:14px/1.7 Arial;color:#716d66}.cards .dark p{color:#c6c0b5}.closing{padding:65px max(9vw,24px);background:var(--ink);color:var(--paper)}.page{padding:100px max(9vw,24px);min-height:65vh}.page h1{font-size:clamp(42px,7vw,76px);font-weight:400}.empty{padding:45px;background:#e9e2d4;margin-top:40px}.empty h2{font-weight:400}footer{font:11px Arial;color:var(--muted)}footer nav{gap:18px} @media(max-width:700px){header{flex-wrap:wrap}#menu{display:block;background:none;color:var(--paper);border:1px solid var(--gold);padding:9px}header nav{display:none;width:100%;flex-direction:column;padding-top:18px}header nav.open{display:flex}.hero{grid-template-columns:1fr;padding-top:60px}.portrait{min-height:230px}.portrait span{font-size:70px}.cards{grid-template-columns:1fr}.section{padding-top:55px}footer{align-items:flex-start;gap:20px;flex-direction:column}footer nav{flex-wrap:wrap}}
+
+/* Citation collection — editorial identity */
+.citations-page{padding-top:76px}
+.citations-intro{max-width:900px;padding-bottom:70px}
+.citations-intro h1{font-size:clamp(44px,7.5vw,86px);line-height:1.02;font-weight:400;letter-spacing:-.045em;margin:25px 0}
+.citations-lead{font:16px/1.85 Arial,sans-serif;max-width:650px;color:#68645d}
+.collection-meta{display:flex;align-items:center;gap:13px;margin-top:30px;font:10px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#827b6f}
+.meta-dot{color:#b18d53}
+.citation-library{border-top:1px solid #d9d0c0;padding-top:48px}
+.library-heading{display:flex;justify-content:space-between;align-items:end;gap:24px}
+.library-heading h2{font-size:clamp(32px,4vw,48px);font-weight:400;margin:12px 0 0}
+.library-note{font:italic 14px Georgia,serif;color:#8a8172}
+.citation-tools{display:flex;flex-direction:column;gap:18px;margin:35px 0 18px}
+.search-box{display:flex;align-items:center;gap:12px;max-width:560px;background:#eee8dd;border:1px solid #ded5c5;padding:0 16px;min-height:52px}
+.search-box>span{font:26px Arial;color:#9b7b43}
+.search-box input{width:100%;border:0;outline:0;background:transparent;color:var(--ink);font:13px Arial,sans-serif;min-height:48px}
+.citation-filters{display:flex;flex-wrap:wrap;gap:8px}
+.filter{border:1px solid #d6cbbb;background:transparent;padding:9px 14px;border-radius:30px;color:#6d665b;font:10px Arial,sans-serif;letter-spacing:.06em;cursor:pointer}
+.filter:hover,.filter.active{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.citation-status{font:10px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#928979;margin:20px 0}
+.citation-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:stretch}
+.quote-card{position:relative;display:flex;flex-direction:column;min-height:330px;padding:30px;background:#ebe5d9;border:1px solid #e1d8c9;overflow:hidden}
+.quote-card:nth-child(4n+2){background:#201f1a;color:#f5f1e8;border-color:#201f1a}
+.quote-card:nth-child(4n+2) .quote-category{color:#d4b77e}
+.quote-card:nth-child(4n+2) .quote-date,.quote-card:nth-child(4n+2) .quote-source{color:#b7b0a3}
+.quote-card-top{display:flex;justify-content:space-between;gap:15px;align-items:center}
+.quote-category{font:9px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#9b7943}
+.quote-date{font:10px Arial,sans-serif;color:#928979}
+.quote-mark{font:76px/.8 Georgia,serif;color:#b8955b;margin:30px 0 8px;height:44px}
+.quote-text{font:clamp(22px,2.8vw,31px)/1.35 Georgia,serif;letter-spacing:-.018em;margin:0 0 28px;max-width:650px;overflow-wrap:anywhere}
+.quote-attribution{margin-top:auto;border-top:1px solid #cfc5b5;padding-top:17px;display:flex;flex-direction:column;gap:5px}
+.quote-card:nth-child(4n+2) .quote-attribution{border-color:#4c4940}
+.quote-author{font:12px Arial,sans-serif;letter-spacing:.04em}
+.quote-source{font:italic 12px Georgia,serif;color:#81796d}
+.quote-actions{display:flex;justify-content:flex-end;margin-top:16px}
+.quote-copy{border:0;background:transparent;color:#927342;padding:7px 0;font:10px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+.quote-copy:hover{text-decoration:underline}
+.quote-image{width:100%;max-height:250px;object-fit:cover;margin:24px 0 0;display:block}
+.quote-featured{grid-column:1/-1;min-height:390px;padding:clamp(30px,6vw,65px);background:#e6dece}
+.quote-featured .quote-text{font-size:clamp(30px,4.6vw,54px);max-width:900px}
+.quote-featured .quote-mark{font-size:100px}
+.citation-empty{margin-top:30px;padding:60px 25px;text-align:center;background:#ebe5d9;border:1px solid #e1d8c9}
+.citation-empty[hidden]{display:none}
+.empty-ornament{display:grid;place-items:center;width:66px;height:66px;border:1px solid var(--gold);color:#a78349;font-size:22px;letter-spacing:.08em;margin:0 auto 25px}
+.citation-empty h2{font-size:clamp(25px,4vw,38px);font-weight:400;margin:12px 0}
+.citation-empty>p:last-child{max-width:520px;margin:0 auto;font:13px/1.8 Arial,sans-serif;color:#777065}
+.citation-signature{display:flex;align-items:center;gap:18px;border-top:1px solid #d9d0c0;margin-top:60px;padding:25px 0;color:#8b806e}
+.citation-signature span{font-size:22px;letter-spacing:.1em;color:#a78349}
+.citation-signature p{font:10px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase}
+@media(max-width:700px){
+ .citations-page{padding-top:55px}
+ .citations-intro{padding-bottom:48px}
+ .library-heading{align-items:flex-start;flex-direction:column}
+ .library-note{margin-top:0}
+ .citation-grid{grid-template-columns:1fr}
+ .quote-card{min-height:290px;padding:24px}
+ .quote-featured{grid-column:auto;min-height:330px}
+ .quote-featured .quote-text{font-size:30px}
+ .collection-meta{flex-wrap:wrap;line-height:1.7}
+}
