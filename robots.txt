@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Sitemap: https://owennana39-source.github.io/nana-owen-site/sitemap.xml
