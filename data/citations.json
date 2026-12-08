@@ -1,1 +1,24 @@
-[]
+[
+  {
+    "id": "2026-12-08-vie-01",
+    "quote": "La vie n'est qu'un parcours éphémère : vis-la bien et tu ne seras pas découragé.",
+    "author": "NANA OWEN",
+    "source": "",
+    "category": "Vie et persévérance",
+    "date": "2026-12-08",
+    "image": "",
+    "image_alt": "",
+    "featured": true
+  },
+  {
+    "id": "2026-12-08-vie-02",
+    "quote": "La vie n'est qu'un jeu ; à toi de savoir y jouer.",
+    "author": "NANA OWEN",
+    "source": "",
+    "category": "Vie et sagesse",
+    "date": "2026-12-08",
+    "image": "",
+    "image_alt": "",
+    "featured": false
+  }
+]
