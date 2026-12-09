@@ -10,16 +10,16 @@ https://owennana39-source.github.io/nana-owen-site/
 
 - Accueil
 - À propos
-- Citations (en préparation)
-- Réflexions (en préparation)
-- Contact (canal public dédié à confirmer)
+- Citations — collection active, recherche, filtres et copie des textes
+- Réflexions — page en préparation, non indexée tant que les textes ne sont pas publiés
+- Contact — formulaire Formspree fonctionnel
 - Conditions d’utilisation
 - Confidentialité
 - Page 404
 
 ## Publication
 
-Le dépôt utilise le mécanisme de publication GitHub Pages intégré. Les modifications poussées sur la branche `main` déclenchent le processus de construction et de déploiement Pages.
+Le dépôt utilise le mécanisme de publication GitHub Pages intégré. Les modifications poussées sur la branche `main` déclenchent le processus de construction et de déploiement Pages. Vérifier l’état du dernier déploiement dans l’onglet Actions avant d’annoncer qu’une modification est visible en production.
 
 ## Référencement
 
@@ -27,19 +27,19 @@ Le dépôt utilise le mécanisme de publication GitHub Pages intégré. Les modi
 - Le fichier `robots.txt` autorise l’exploration des pages publiques.
 - Le sitemap est disponible à l’adresse :
   https://owennana39-source.github.io/nana-owen-site/sitemap.xml
-- Les pages Citations, Réflexions et Contact restent temporairement exclues de l’index Google tant que leur contenu n’est pas complet.
-- Une demande d’indexation ne garantit pas l’inclusion dans les résultats de recherche.
+- Les pages Accueil, À propos, Citations, Contact, Confidentialité et Conditions sont référencées dans le sitemap.
+- La page Réflexions reste exclue de l’index tant que son contenu est vide.
+- Une demande d’indexation dans Search Console ne garantit pas l’inclusion dans les résultats de recherche.
 
 ## Contenus et confidentialité
 
-Les citations, réflexions, informations biographiques et coordonnées ne sont pas inventées. Elles seront publiées après validation de leur contenu.
+Les citations, réflexions, informations biographiques et coordonnées ne sont pas inventées. Les citations sont publiées après relecture. Aucune adresse e-mail personnelle ni aucun numéro de téléphone n’est affiché sur le site. Le formulaire transmet les messages à Formspree ; son adresse de notification doit être gérée dans les paramètres privés du compte Formspree.
 
 Le portrait personnel n’est pas encore intégré dans cette version publique ; le monogramme sert de visuel temporaire.
 
 ## Administration
 
 L’espace d’administration et son backend Supabase ne sont pas activés dans cette version publique. Ne jamais publier de mot de passe, jeton ou clé privée dans ce dépôt.
-
 
 ## Publication quotidienne des citations
 
