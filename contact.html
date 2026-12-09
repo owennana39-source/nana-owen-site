@@ -3,17 +3,28 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Contact — NANA OWEN</title>
-<meta name="description" content="Page de contact de NANA OWEN. Les coordonnées publiques seront ajoutées après mise en place d’un canal dédié.">
-<meta name="robots" content="noindex,follow">
+<meta name="description" content="Contacter NANA OWEN grâce au formulaire de contact officiel.">
 <link rel="canonical" href="https://owennana39-source.github.io/nana-owen-site/contact.html">
 <link rel="icon" href="assets/favicon.svg"><link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 <header><a class="brand" href="index.html"><b>NO</b><span>NANA OWEN<small>CITATIONS &amp; RÉFLEXIONS</small></span></a><button id="menu" aria-expanded="false" aria-controls="nav">Menu</button><nav id="nav"><a href="index.html">Accueil</a><a href="citations.html">Citations</a><a href="reflexions.html">Réflexions</a><a href="a-propos.html">À propos</a><a href="contact.html" aria-current="page">Contact</a></nav></header>
-<main class="page">
+<main class="page contact-page">
 <p class="eyebrow">ÉCHANGER</p><h1>Entrer en<br><em>contact.</em></h1>
-<p>Pour préserver la confidentialité, les coordonnées personnelles ne sont pas publiées ici. Un canal de contact public dédié sera ajouté après sa mise en place.</p>
-<div class="empty"><p class="eyebrow">BIENTÔT DISPONIBLE</p><h2>Un espace pour vos messages.</h2><p>Un formulaire pourra être ajouté après le choix et la vérification d’un service d’envoi adapté. Aucun message n’est collecté par cette page pour le moment.</p></div>
+<p>Une question, une remarque ou une proposition concernant les citations et les réflexions publiées ici ? Vous pouvez envoyer un message à l’aide du formulaire ci-dessous.</p>
+<section class="contact-panel" aria-labelledby="contact-heading">
+<p class="eyebrow">VOTRE MESSAGE</p>
+<h2 id="contact-heading">Écrivez à NANA OWEN.</h2>
+<form class="contact-form" action="https://formspree.io/f/xnpvjqpd" method="POST">
+<div class="form-field"><label for="contact-name">Nom</label><input id="contact-name" name="name" type="text" maxlength="100" autocomplete="name" required></div>
+<div class="form-field"><label for="contact-email">Adresse e-mail</label><input id="contact-email" name="email" type="email" maxlength="254" autocomplete="email" required></div>
+<div class="form-field"><label for="contact-message">Message</label><textarea id="contact-message" name="message" rows="7" maxlength="3000" required></textarea></div>
+<input class="contact-honeypot" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+<input type="hidden" name="_subject" value="Nouveau message — site NANA OWEN">
+<button class="contact-submit" type="submit">Envoyer le message</button>
+</form>
+<p class="contact-note">En envoyant ce formulaire, vous acceptez que les informations saisies soient transmises à Formspree pour acheminer votre message. Consultez la <a href="confidentialite.html">politique de confidentialité</a>. N’envoyez pas d’informations sensibles.</p>
+</section>
 </main>
 <footer><span>© <span data-year></span> NANA OWEN</span><nav><a href="confidentialite.html">Confidentialité</a><a href="conditions.html">Conditions</a></nav></footer>
 <script src="assets/js/site.js"></script>
