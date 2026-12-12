@@ -75,3 +75,7 @@
 .contact-note a{text-decoration:underline;text-underline-offset:3px}
 .contact-honeypot{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
 @media(max-width:700px){.contact-panel{padding:24px 18px}.contact-submit{width:100%}}
+
+/* NANA OWEN identity */
+.brand img{display:block;width:44px;height:44px;object-fit:cover;border-radius:50%;border:1px solid var(--gold);box-shadow:0 0 18px rgba(198,166,107,.18)}
+.portrait{gap:18px;overflow:hidden;padding:24px}.portrait img{display:block;width:min(100%,310px);height:auto;aspect-ratio:1;object-fit:contain;border-radius:50%;filter:drop-shadow(0 10px 25px rgba(0,0,0,.35))}.about-profile{display:flex;align-items:center;gap:28px;margin:0 0 55px;padding:28px;background:#e9e2d4;border:1px solid #d8cbb5;max-width:680px}.about-profile img{width:140px;height:140px;object-fit:cover;border-radius:50%;border:2px solid var(--gold)}.about-profile h2{font-size:30px;font-weight:400;margin:8px 0}.about-profile p:last-child{margin:0;font-size:13px;letter-spacing:.06em}@media(max-width:520px){.about-profile{align-items:flex-start;gap:16px;padding:18px}.about-profile img{width:92px;height:92px}.about-profile h2{font-size:23px}}
