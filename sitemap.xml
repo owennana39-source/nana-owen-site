@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://owennana39-source.github.io/nana-owen-site/</loc></url>
-  <url><loc>https://owennana39-source.github.io/nana-owen-site/a-propos.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url><loc>https://owennana39-source.github.io/nana-owen-site/</loc><image:image><image:loc>https://owennana39-source.github.io/nana-owen-site/assets/images/nana-owen-profile.webp</image:loc><image:title>NANA OWEN — visuel officiel</image:title><image:caption>Emblème officiel NANA OWEN</image:caption></image:image></url>
+  <url><loc>https://owennana39-source.github.io/nana-owen-site/a-propos.html</loc><image:image><image:loc>https://owennana39-source.github.io/nana-owen-site/assets/images/nana-owen-profile.webp</image:loc><image:title>Profil officiel de NANA OWEN</image:title></image:image></url>
   <url><loc>https://owennana39-source.github.io/nana-owen-site/citations.html</loc></url>
   <url><loc>https://owennana39-source.github.io/nana-owen-site/confidentialite.html</loc></url>
   <url><loc>https://owennana39-source.github.io/nana-owen-site/conditions.html</loc></url>
