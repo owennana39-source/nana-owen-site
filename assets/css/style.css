@@ -85,3 +85,8 @@
 .skip-link:focus{transform:translateY(0)}
 :where(a,button,input,textarea):focus-visible{outline:3px solid #1765ff;outline-offset:3px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* Featured citation on the home page */
+.home-quote{display:flex;align-items:center;justify-content:space-between;gap:36px;padding:70px max(9vw,24px);background:#e9e2d4;border-top:1px solid #d9d0c0;border-bottom:1px solid #d9d0c0}
+.home-quote>div{max-width:780px}.home-quote h2{font-size:clamp(30px,4vw,46px);font-weight:400;margin:15px 0 24px}.home-quote blockquote{margin:0;font:clamp(22px,3.2vw,36px)/1.35 Georgia,serif;color:#29251f}.home-quote-author{font:10px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#8a7149;margin:20px 0}.home-quote img{width:clamp(100px,16vw,180px);height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;border:2px solid var(--gold);box-shadow:0 10px 28px rgba(0,0,0,.12)}
+@media(max-width:600px){.home-quote{align-items:flex-start;flex-direction:column-reverse;padding-top:45px;padding-bottom:45px}.home-quote img{width:112px}}
