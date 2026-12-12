@@ -24,6 +24,9 @@ Le dépôt utilise le mécanisme de publication GitHub Pages intégré. Les modi
 ## Référencement
 
 - La page d’accueil contient la balise de validation Google Search Console.
+- Les pages publiques utilisent des titres, descriptions, URL canoniques et métadonnées de partage.
+- Le visuel officiel est référencé dans les métadonnées sociales et le sitemap d’images.
+- La page Citations contient les textes initiaux dans son HTML pour rester lisible sans JavaScript.
 - Le fichier `robots.txt` autorise l’exploration des pages publiques.
 - Le sitemap est disponible à l’adresse :
   https://owennana39-source.github.io/nana-owen-site/sitemap.xml
@@ -35,7 +38,13 @@ Le dépôt utilise le mécanisme de publication GitHub Pages intégré. Les modi
 
 Les citations, réflexions, informations biographiques et coordonnées ne sont pas inventées. Les citations sont publiées après relecture. Aucune adresse e-mail personnelle ni aucun numéro de téléphone n’est affiché sur le site. Le formulaire transmet les messages à Formspree ; son adresse de notification doit être gérée dans les paramètres privés du compte Formspree.
 
-Le portrait personnel n’est pas encore intégré dans cette version publique ; le monogramme sert de visuel temporaire.
+Le visuel officiel fourni par NANA OWEN est intégré aux pages publiques, aux aperçus de partage et aux données structurées. Fichier publié : `assets/images/nana-owen-profile.webp`. Le favicon conserve un monogramme NO simplifié, plus lisible à petite taille.
+
+## Identité et accessibilité
+
+- Le visuel officiel est utilisé dans l’en-tête et les pages d’identité.
+- Les pages disposent d’un lien d’accès direct au contenu, d’un menu mobile accessible et d’indicateurs de focus clavier.
+- Les animations de défilement sont réduites lorsque le visiteur préfère limiter les mouvements.
 
 ## Administration
 
